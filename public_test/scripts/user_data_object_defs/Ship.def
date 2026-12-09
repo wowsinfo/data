@@ -14,6 +14,17 @@
 			<Editable> True </Editable>
 		</exteriorId>
 
+		<camouflageId>
+			<Type> STRING </Type>
+			<Editable> True </Editable>
+		</camouflageId>
+
+		<camouflageSchemeId>
+			<Type> UINT8 </Type>
+			<Editable> True </Editable>
+			<Default> 0 </Default>
+		</camouflageSchemeId>
+
 		<useOnlyMainLOD>
 			<Type> BOOL </Type>
 			<Editable> true </Editable>

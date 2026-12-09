@@ -3,7 +3,7 @@
 
 		<debugExec>
 			<Args>
-				<methodName> STRING </methodName>
+				<methodId> UINT8 </methodId>
 				<pickledArgs> BLOB </pickledArgs>
 			</Args>
 			<VariableLengthHeaderSize>

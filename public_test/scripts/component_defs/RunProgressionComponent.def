@@ -1,29 +1,40 @@
 <root>
 	<BaseMethods>
-		<dev_getProgress>
+		<endRun>
 			<Exposed/>
 			<Args>
 				<namespace> STRING </namespace>
-				<ownerIdx> STRING </ownerIdx>
-				<scope> STRING </scope>
+				<shipId> SHIP_ID </shipId>
 			</Args>
-		</dev_getProgress>
+			<ReturnValues>
+				<result> UINT8 </result>
+			</ReturnValues>
+		</endRun>
 
-		<dev_getRPL>
+		<dev_getRun>
 			<Exposed/>
 			<Args>
 				<namespace> STRING </namespace>
-				<ownerIdx> STRING </ownerIdx>
-				<scope> STRING </scope>
+				<shipId> SHIP_ID </shipId>
 			</Args>
-		</dev_getRPL>
+		</dev_getRun>
+
+		<dev_playRunBattle>
+			<Exposed/>
+			<Args>
+				<namespace> STRING </namespace>
+				<shipId> SHIP_ID </shipId>
+				<outcome> STRING </outcome>
+				<stars> UINT8 </stars>
+				<endConditionMatched> BOOL </endConditionMatched>
+			</Args>
+		</dev_playRunBattle>
 
 		<dev_addProgress>
 			<Exposed/>
 			<Args>
 				<namespace> STRING </namespace>
-				<ownerIdx> STRING </ownerIdx>
-				<scope> STRING </scope>
+				<shipId> SHIP_ID </shipId>
 				<progress> UINT32 </progress>
 			</Args>
 		</dev_addProgress>
@@ -32,25 +43,24 @@
 			<Exposed/>
 			<Args>
 				<namespace> STRING </namespace>
-				<ownerIdx> STRING </ownerIdx>
-				<scope> STRING </scope>
+				<shipId> SHIP_ID </shipId>
 			</Args>
 		</dev_resetProgress>
 
-		<preBattleResetProgress>
+		<dev_resetNamespace>
 			<Exposed/>
 			<Args>
 				<namespace> STRING </namespace>
-				<ownerIdx> STRING </ownerIdx>
-				<scope> STRING </scope>
-				<scenarioName> STRING </scenarioName>
 			</Args>
-		</preBattleResetProgress>
+		</dev_resetNamespace>
 	</BaseMethods>
 
 	<ClientMethods>
 		<fullSyncRunProgressions>
-			<Arg> MSGPACK_BLOB </Arg>
+			<Args>
+				<configs> MSGPACK_BLOB </configs>
+				<runProgressions> MSGPACK_BLOB </runProgressions>
+			</Args>
 		</fullSyncRunProgressions>
 
 		<partialSyncRunProgressions>

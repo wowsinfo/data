@@ -351,10 +351,6 @@
                 <WarnLevel>none</WarnLevel>
             </VariableLengthHeaderSize>
         </receiveDamageReport>
-        <targetLoss>
-            <Arg>UINT8</Arg>
-            <Arg>UINT16</Arg>
-        </targetLoss>
         <receive_addSquadron>
             <Args>
                 <paramsID>GAMEPARAMS_ID</paramsID>
@@ -497,13 +493,16 @@
         </squadronConsumableSelected>
         <squadronConsumableUsed>
             <Args>
-                <squadronID>PLANE_ID</squadronID>
+                <vehicleID>ENTITY_ID</vehicleID>
+                <shellIndex>UINT8</shellIndex>
                 <consumableUsageParams>CONSUMABLE_USAGE_PARAMS</consumableUsageParams>
+                <workPreparationTime>FLOAT32</workPreparationTime>
             </Args>
         </squadronConsumableUsed>
         <squadronConsumablePaused>
             <Args>
-                <squadronID>PLANE_ID</squadronID>
+                <vehicleID>ENTITY_ID</vehicleID>
+                <shellIndex>UINT8</shellIndex>
                 <consType>CONSUMABLE_ID</consType>
             </Args>
         </squadronConsumablePaused>
@@ -514,15 +513,10 @@
                 <value>BOOL</value>
             </Args>
         </squadronConsumableEnabled>
-        <ownSquadronConsumableInterrupted>
-            <Args>
-                <squadronIndex>PLANE_ID</squadronIndex>
-                <consType>CONSUMABLE_ID</consType>
-            </Args>
-        </ownSquadronConsumableInterrupted>
         <squadronConsumableInterrupted>
             <Args>
-                <squadronID>PLANE_ID</squadronID>
+                <vehicleID>ENTITY_ID</vehicleID>
+                <shellIndex>UINT8</shellIndex>
                 <consType>CONSUMABLE_ID</consType>
             </Args>
         </squadronConsumableInterrupted>
@@ -954,6 +948,16 @@
                 <drawTime>FLOAT</drawTime>
             </Args>
         </onDrawMinefieldPrediction>
+        <processBotCommand>
+            <Args>
+                <cmdName>UNICODE_STRING</cmdName>
+                <cmdArgs>JSON_BLOB</cmdArgs>
+                <timeout>UINT16</timeout>
+            </Args>
+            <ReturnValues>
+                <result>JSON_BLOB</result>
+            </ReturnValues>
+        </processBotCommand>
     </ClientMethods>
     <CellMethods>
         <selectSquadConsumable>
@@ -1209,8 +1213,12 @@
         </dev_setFloatCellAppData>
         <dev_setFloatShipParam>
             <Exposed>OWN_CLIENT</Exposed>
-            <Arg>BLOB</Arg>
-            <Arg>FLOAT</Arg>
+            <Args>
+                <paramPath>ARRAY
+                    <of>STRING</of>
+                </paramPath>
+                <paramValue>FLOAT</paramValue>
+            </Args>
         </dev_setFloatShipParam>
         <dev_bot_spawnSplashAtShootPos>
             <Exposed>OWN_CLIENT</Exposed>

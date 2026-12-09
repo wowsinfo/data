@@ -206,7 +206,7 @@
         <setTrace>
             <Arg>BOOL</Arg>
         </setTrace>
-        <curVersion_15_11_0_13699982></curVersion_15_11_0_13699982>
+        <curVersion_16_0_13774314></curVersion_16_0_13774314>
         <updateSSEProgress>
             <Arg>STRING</Arg>
             <VariableLengthHeaderSize>
@@ -426,6 +426,16 @@
                 <masteryBadge>MASTERY_BADGE</masteryBadge>
             </Args>
         </onMasteryBadgeCreated>
+        <processBotCommand>
+            <Args>
+                <cmdName>UNICODE_STRING</cmdName>
+                <cmdArgs>JSON_BLOB</cmdArgs>
+                <timeout>UINT16</timeout>
+            </Args>
+            <ReturnValues>
+                <result>JSON_BLOB</result>
+            </ReturnValues>
+        </processBotCommand>
     </ClientMethods>
     <CellMethods></CellMethods>
     <BaseMethods>
@@ -467,7 +477,9 @@
         </chatMessage>
         <dev_bot_setTestBattleParams>
             <Exposed></Exposed>
-            <Arg>BLOB</Arg>
+            <Args>
+                <params>MSGPACK_BLOB</params>
+            </Args>
         </dev_bot_setTestBattleParams>
         <checkGamePing>
             <Arg>UINT64</Arg>

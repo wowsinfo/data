@@ -41,5 +41,6 @@
 		<const name="BLACKFADE"				value="blackfade"/>
 		<const name="CROSSFADE"				value="crossfade"/>
 		<const name="VIDEO"					value="video"/>
+		<const name="NONE"					value="none"/>
 	</enum>
 </constants>

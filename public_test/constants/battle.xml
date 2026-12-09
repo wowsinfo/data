@@ -120,6 +120,16 @@
 		<const name="IDLEGAME" 			value="23"/>
 	</enum>
 
+	<!-- [WWSD-249062] Compact ShipInfo -->
+	<enum name="COMPACT_SHIP_INFO_MODE" type="Integer">
+		<const name="NONE"		value="0"/>
+		<const name="CROSSHAIR"	value="1"/>
+		<const name="CURSOR"	value="2"/>
+		<const name="TACTICAL"	value="3"/>
+
+		<value_to_name/>
+	</enum>
+
 	<enum name="WORLD_MARKERS_LAYER" type="String">
 		<const name="SEA" 			value="sea"/>
 		<const name="SHIPS" 		value="ships"/>
@@ -401,6 +411,8 @@
 			SHIP_PARAMS_CHANGE_BY_BUFFS, SHIP_PARAMS_CHANGE_BY_MODIFIERS, SHIP_PARAMS_CHANGE_BY_CRIT_MODULES, SHIP_PARAMS_CHANGE_BY_BROKEN_MODULES,
 			SHIP_PARAMS_CHANGE_BY_SPECIAL_MODULES, EMERGENCY_SURFACING, SHIP_PARAMS_CHANGE_BY_NOT_SPECIAL_MODULES, REPAIR,
 			BATTLE_CARD_SELECTOR_AVAILABLE, SHIP_PARAMS_CHANGE_BY_INNATE_SKILLS, ILLUMINATED, AA_AIMED_FIRE, KILLER_STORM"/>
+
+		<range name="STATUS_PANEL_HIDDEN_WHEN_PERMANENT" values="SHIP_PARAMS_CHANGE_BY_TALENTS, SHIP_PARAMS_CHANGE_BY_PERKS, SHIP_PARAMS_CHANGE_BY_INNATE_SKILLS"/>
 
 		<range name="SHIP_STATE_AND_EQUIPMENT_TYPES" values="SHIP_PARAMS_CHANGE_BY_CONSUMABLES,
 			SHIP_PARAMS_CHANGE_BY_CRIT_MODULES, SHIP_PARAMS_CHANGE_BY_BROKEN_MODULES, SHIP_PARAMS_CHANGE_BY_SPECIAL_MODULES, SHIP_PARAMS_CHANGE_BY_BATTERY_STATE, EMERGENCY_SURFACING, SHIP_PARAMS_CHANGE_BY_DEPTH,
@@ -1242,6 +1254,7 @@
 		<const name="WEATHER"			value="5"/>
 		<const name="TIME_OF_DAY"		value="6"/>
 		<const name="MINES"				value="7"/>
+		<const name="ENEMY_FLAGSHIPS"	value="8"/>
 
 		<value_to_name/>
 	</enum>
@@ -1250,6 +1263,11 @@
 	<enum name="BATTLE_STATISTICS_PAGE" type="Integer">
 		<const name="MAIN"		value="0"/>
 		<const name="DETAILS"	value="1"/>
+	</enum>
+
+	<enum name="BATTLE_STATISTICS_SCREEN" type="Integer">
+		<const name="LOADING"	value="0"/>
+		<const name="BATTLE"	value="1"/>
 	</enum>
 
 </constants>

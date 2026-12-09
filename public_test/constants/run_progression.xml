@@ -1,10 +1,33 @@
 <?xml version="1.0"?>
 <constants>
 	<enum name="RUN_PROGRESSION_NAMESPACE" type="String">
-		<const name="BERMUDA"		    value="bermuda"/>
+		<const name="BERMUDA"				value="bermuda"/>
+		<const name="HARD_MODE_OPERATIONS"	value="hard_mode_ops"/>
 	</enum>
 
-	<enum name="RUN_PROGRESSION_SCOPE" type="String">
-		<const name="BATTLE_WIN"		value="battle_win"/>
+	<enum name="RUN_PROGRESSION_SOURCE" type="String">
+		<const name="STARS"		value="stars"/>
+		<const name="WINS"		value="wins"/>
+	</enum>
+
+	<enum name="RUN_PROGRESSION_COSMETIC_KIND" type="String">
+		<const name="PERMOFLAGE"		value="permoflage"/>
+		<const name="SHIP_DESTRUCTION"	value="shipDestruction"/>
+	</enum>
+
+	<enum name="RUN_END_REASON" type="String">
+		<const name="MAX_RPL"			value="maxRPL"/>
+		<const name="MAX_DEFEATS"		value="maxDefeats"/>
+		<const name="MANUAL"			value="manual"/>
+		<const name="VERSION_RESET"	value="versionReset"/>
+		<const name="SHIP_SOLD"		value="shipSold"/>
+		<const name="END_CONDITION"	value="endCondition"/>
+	</enum>
+
+	<enum name="END_RUN_RESULT" type="Integer">
+		<const name="SUCCESS"		value="0"/>
+		<const name="NO_RUN"		value="1"/>
+		<const name="SHIP_LOCKED"	value="2"/>
+		<const name="FAILED"		value="3"/>
 	</enum>
 </constants>

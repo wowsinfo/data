@@ -66,6 +66,7 @@
 			<Arg>	BLOB	</Arg>
 			<Arg>	BOOL	</Arg>
 			<Arg>	BOOL	</Arg>
+			<VariableLengthHeaderSize> 2 </VariableLengthHeaderSize>
 		</receiveSomeSplashInfo>
 		<receiveHitLocationsInitialState>
 			<Arg> ARRAY <of> UINT8 </of> </Arg>
@@ -156,5 +157,6 @@
 		<_HitLocationManagerOwner__healthRegenPercent/>
 		<_HitLocationManagerOwner__healthRegenSpeed/>
 		<healthToRegenerate/>
+		<baseMaxHealth/>
 	</TempProperties>
 </root>

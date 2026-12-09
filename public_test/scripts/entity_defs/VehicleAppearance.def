@@ -12,6 +12,16 @@
             <Flags>ALL_CLIENTS</Flags>
             <Default>True</Default>
         </useOnlyMainLOD>
+        <camouflageId>
+            <Type>UINT32</Type>
+            <Flags>ALL_CLIENTS</Flags>
+            <Default>0</Default>
+        </camouflageId>
+        <camouflageSchemeId>
+            <Type>UINT8</Type>
+            <Flags>ALL_CLIENTS</Flags>
+            <Default>0</Default>
+        </camouflageSchemeId>
         <isPlayersVehicle>
             <Type>BOOL</Type>
             <Flags>ALL_CLIENTS</Flags>

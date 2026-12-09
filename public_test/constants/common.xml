@@ -457,6 +457,7 @@
 		<const name="KNOWS_ABOUT_NEWS"							value="22"	/>
 		<!-- Temporarily unused. Revive for WWSD-247044 and update the marker logic for new players. -->
 		<const name="KNOWS_ABOUT_PREFERENCES_UPDATE"			value="23"	/>
+		<const name="KNOWS_ABOUT_HARD_MODE_OPERATIONS_RULES"	value="24"	/>
 	</enum>
 
 	<enum name="BRAWLS_DENY_REASONS" type="BinaryShift">
@@ -492,6 +493,9 @@
 		<const name="SNOWFLAKES"		value='snowflakes' />
 		<const name="PARAGON_BONUS"		value='paragon_bonus' />
 		<const name="TEMPORARY_BRANCH"	value='temp_branch' />
+		<const name="HARD_MODE_RUN"		value='hard_mode_run' />
+
+		<value_to_name/>
 	</enum>
 
 	<enum name="LOADING_PROCESS" type="Integer">
@@ -1408,6 +1412,7 @@
 		<const name="SQUADRON_SWITCH"		value="ub2:ship_info_squadron_switch"/>
 		<const name="SQUADRON_ARMAMENT"		value="ub2:ship_info_squadron_armament"/>
 		<const name="SQUADRON_CONSUMABLE"	value="ub2:ship_info_squadron_consumable"/>
+		<const name="COMPACT_SHIP_INFO"		value="ub2:compact_ship_info"/>
 	</enum>
 
 	<enum name="EVENT_HUB_FLAGS" type="Integer">
@@ -1689,6 +1694,8 @@
 		<const name="EXP_BONUS"					value="ub1:ship_filter_special_exp_bonus"/>
 		<const name="WITH_COMMANDER"			value="ub1:ship_filter_special_with_commander"/>
 		<const name="WITHOUT_COMMANDER"			value="ub1:ship_filter_special_without_commander"/>
+		<const name="TEMPORARY_BRANCH"			value="ub1:ship_filter_special_temp_branch"/>
+		<const name="HARD_MODE_RUN"				value="ub1:ship_filter_special_hard_mode_run"/>
 	</enum>
 
 	<!-- Used as an array index -->
@@ -1797,4 +1804,17 @@
         <const name="CHRISTMAS_TREE_REWARD_TOOLTIP" value="ub2:ny_tree_reward_tooltip_" />
         <const name="SHIP_TOKEN_CLAIM_BUTTON" value="gf:ny_gift_claim_button_clicked" />
     </enum>
+
+	<enum name="HARD_MODE_OPERATIONS_STATISTICS" type="String">
+		<const name="PORT_BANNER_CLICKED"							value="ub2:hard_mode_operations_port_banner_clicked"/>
+		<const name="PORT_BANNER_HOVERED"							value="ub2:hard_mode_operations_port_banner_hovered"/>
+		<const name="ONBOARDING_MODAL_DISPLAYED"					value="ub2:hard_mode_operations_onboarding_modal_displayed"/>
+		<const name="ONBOARDING_MODAL_CLOSED_ESC"					value="ub2:hard_mode_operations_onboarding_modal_closed_esc"/>
+		<const name="ONBOARDING_MODAL_CLOSED_BUTTON"				value="ub2:hard_mode_operations_onboarding_modal_closed_button"/>
+		<const name="BATTLE_FEATURES_PROGRESSION_PAGE_DISPLAYED"	value="ub2:hard_mode_operations_battle_features_progression_page_displayed"/>
+		<const name="BATTLE_FEATURES_FLAGSHIPS_PAGE_DISPLAYED"		value="ub2:hard_mode_operations_battle_features_flagships_page_displayed"/>
+		<const name="BATTLE_FEATURES_RULES_PAGE_DISPLAYED"			value="ub2:hard_mode_operations_battle_features_rules_page_displayed"/>
+		<const name="LOADING_SCREEN_DIFFICULTY_HOVERED"				value="ub2:hard_mode_operations_loading_screen_difficulty_hovered"/>
+		<const name="BATTLE_TAB_DIFFICULTY_HOVERED"					value="ub2:hard_mode_operations_battle_tab_difficulty_hovered"/>
+	</enum>
 </constants>

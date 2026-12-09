@@ -73,9 +73,57 @@
 		<range name="PVP_EVENTS"				values="UNBREAKABLE_FRONT, ASYM_COOP"/>
 	</enum>
 
+	<enum name="OPERATIONS" type="String">
+		<const name="HARD_MODE" value="PCVO036_OP_Hard_Mode"/>
+	</enum>
+
 	<enum name="SCENARIOS" type="String">
-		<const name="MODERN_ERA_ATTACK"			value="1_modernEra_PvE_Attack"	/>
-		<const name="MODERN_ERA_DEFENCE"		value="2_modernEra_PvE_Defence"	/>
+		<const name="MODERN_ERA_ATTACK"				value="1_modernEra_PvE_Attack"	/>
+		<const name="MODERN_ERA_DEFENCE"			value="2_modernEra_PvE_Defence"	/>
+
+		<const name="AEGIS_HARD_MODE_1"				value="PCVO001_OP_01_01_37_Ridge_HARD_MODE_1"/>
+		<const name="AEGIS_HARD_MODE_2"				value="PCVO001_OP_01_01_37_Ridge_HARD_MODE_2"/>
+		<const name="AEGIS_HARD_MODE_3"				value="PCVO001_OP_01_01_37_Ridge_HARD_MODE_3"/>
+		<const name="AEGIS_HARD_MODE_4"				value="PCVO001_OP_01_01_37_Ridge_HARD_MODE_4"/>
+
+		<const name="RAPTOR_RESCUE_HARD_MODE_1"		value="PCVO003_OP_01_03_s03_Labyrinth_HARD_MODE_1"/>
+		<const name="RAPTOR_RESCUE_HARD_MODE_2"		value="PCVO003_OP_01_03_s03_Labyrinth_HARD_MODE_2"/>
+		<const name="RAPTOR_RESCUE_HARD_MODE_3"		value="PCVO003_OP_01_03_s03_Labyrinth_HARD_MODE_3"/>
+		<const name="RAPTOR_RESCUE_HARD_MODE_4"		value="PCVO003_OP_01_03_s03_Labyrinth_HARD_MODE_4"/>
+
+		<const name="NEWPORT_HARD_MODE_1"			value="PCVO004_OP_01_04_s02_Naval_Defense_HARD_MODE_1"/>
+		<const name="NEWPORT_HARD_MODE_2"			value="PCVO004_OP_01_04_s02_Naval_Defense_HARD_MODE_2"/>
+		<const name="NEWPORT_HARD_MODE_3"			value="PCVO004_OP_01_04_s02_Naval_Defense_HARD_MODE_3"/>
+		<const name="NEWPORT_HARD_MODE_4"			value="PCVO004_OP_01_04_s02_Naval_Defense_HARD_MODE_4"/>
+
+		<const name="HERMES_HARD_MODE_1"			value="PCVO010_OP_09_s09_LePVE_HARD_MODE_1"/>
+		<const name="HERMES_HARD_MODE_2"			value="PCVO010_OP_09_s09_LePVE_HARD_MODE_2"/>
+		<const name="HERMES_HARD_MODE_3"			value="PCVO010_OP_09_s09_LePVE_HARD_MODE_3"/>
+		<const name="HERMES_HARD_MODE_4"			value="PCVO010_OP_09_s09_LePVE_HARD_MODE_4"/>
+
+		<const name="CHERRY_BLOSSOM_HARD_MODE_1"	value="PCVO011_OP_10_s10_USS_CL_HARD_MODE_1"/>
+		<const name="CHERRY_BLOSSOM_HARD_MODE_2"	value="PCVO011_OP_10_s10_USS_CL_HARD_MODE_2"/>
+		<const name="CHERRY_BLOSSOM_HARD_MODE_3"	value="PCVO011_OP_10_s10_USS_CL_HARD_MODE_3"/>
+		<const name="CHERRY_BLOSSOM_HARD_MODE_4"	value="PCVO011_OP_10_s10_USS_CL_HARD_MODE_4"/>
+
+		<const name="TOKYO_EXPRESS_HARD_MODE_1"		value="WW2_OPERATION_2_HARD_MODE_1"/>
+		<const name="TOKYO_EXPRESS_HARD_MODE_2"		value="WW2_OPERATION_2_HARD_MODE_2"/>
+		<const name="TOKYO_EXPRESS_HARD_MODE_3"		value="WW2_OPERATION_2_HARD_MODE_3"/>
+		<const name="TOKYO_EXPRESS_HARD_MODE_4"		value="WW2_OPERATION_2_HARD_MODE_4"/>
+
+		<const name="PACIFIC_OFFENSIVE_HARD_MODE_1"	value="WW2_OPERATION_3_HARD_MODE_1"/>
+		<const name="PACIFIC_OFFENSIVE_HARD_MODE_2"	value="WW2_OPERATION_3_HARD_MODE_2"/>
+		<const name="PACIFIC_OFFENSIVE_HARD_MODE_3"	value="WW2_OPERATION_3_HARD_MODE_3"/>
+		<const name="PACIFIC_OFFENSIVE_HARD_MODE_4"	value="WW2_OPERATION_3_HARD_MODE_4"/>
+
+		<range name="WITH_ENEMY_FLAGSHIPS" values="
+			AEGIS_HARD_MODE_1, AEGIS_HARD_MODE_2, AEGIS_HARD_MODE_3, AEGIS_HARD_MODE_4,
+			RAPTOR_RESCUE_HARD_MODE_1, RAPTOR_RESCUE_HARD_MODE_2, RAPTOR_RESCUE_HARD_MODE_3, RAPTOR_RESCUE_HARD_MODE_4,
+			NEWPORT_HARD_MODE_1, NEWPORT_HARD_MODE_2, NEWPORT_HARD_MODE_3, NEWPORT_HARD_MODE_4,
+			HERMES_HARD_MODE_1, HERMES_HARD_MODE_2, HERMES_HARD_MODE_3, HERMES_HARD_MODE_4,
+			CHERRY_BLOSSOM_HARD_MODE_1, CHERRY_BLOSSOM_HARD_MODE_2, CHERRY_BLOSSOM_HARD_MODE_3, CHERRY_BLOSSOM_HARD_MODE_4,
+			TOKYO_EXPRESS_HARD_MODE_1, TOKYO_EXPRESS_HARD_MODE_2, TOKYO_EXPRESS_HARD_MODE_3, TOKYO_EXPRESS_HARD_MODE_4,
+			PACIFIC_OFFENSIVE_HARD_MODE_1, PACIFIC_OFFENSIVE_HARD_MODE_2, PACIFIC_OFFENSIVE_HARD_MODE_3, PACIFIC_OFFENSIVE_HARD_MODE_4"/>
 	</enum>
 
 	<enum name = "CONFIRMATION_WINDOW_TYPE" type="String">
@@ -389,6 +437,7 @@
 		<const name="PORT_LOGS"			value="port_logs"/>
 		<const name="HUB2D_LOGS"		value="hub2d_logs"/>
 		<const name="LOBBY_AFK_LOGS"	value="lobby_afk_logs"/>
+		<const name="BATTLE_UI_LOGS"	value="battle_ui_logs"/>
 	</enum>
 
 	<enum name="PORT_LOGS_EVENTS" type="String">
@@ -401,13 +450,6 @@
 		<const name="PORT_SET_CURRENT"	value="port_set_current"/>
 		<const name="PORT_SET_SAVED"	value="port_set_saved"/>
 		<const name="PORT_SET_DEFAULT"	value="port_set_default"/>
-	</enum>
-
-	<enum name="EVENT_PASS_CHAPTERS" type="Integer">
-		<const name="CHAPTER_1" 			value="15111"	/>
-		<const name="CHAPTER_2" 			value="15112"	/>
-
-		<value_to_name/>
 	</enum>
 
 	<enum name="SCORE_TIMER_SPECIAL_VALUES" type="Integer">
@@ -425,6 +467,77 @@
 	<enum name="LOBBY_AFK_LOGS_EVENTS" type="String">
 		<const name="AFK_STARTED"		value="afk_started"/>
 		<const name="AFK_ENDED"			value="afk_ended"/>
+	</enum>
+
+	<enum name="BATTLE_UI_LOGS_EVENTS" type="String">
+		<const name="QUICK_COMMAND_EVENT"	value="quick_command_event"/>
+	</enum>
+
+	<enum name="QUICK_COMMAND_EVENT_NAMES" type="String">
+		<const name="QUICK_COMMAND_MENU_OPENED"			value="quick_command_menu_opened"/>
+		<const name="QUICK_COMMAND_SMALL_MENU_OPENED"	value="quick_command_small_menu_opened"/>
+		<const name="TACTIC_NEUTRAL_DROP_ZONE"			value="cmd_quick_tactic_neutral_drop_zone"/>
+	</enum>
+
+	<!-- Add new values only at the end -->
+	<enum name="QUICK_COMMAND_EVENT_IDS" type="Integer">
+		<const name="UNKNOWN"							value="0"/>
+		<const name="QUICK_COMMAND_MENU_OPENED"			value="1"/>
+		<const name="QUICK_COMMAND_SMALL_MENU_OPENED"	value="2"/>
+		<const name="MAP_RECT_ATTENTION"				value="3"/>
+		<const name="MAP_POINT_ATTENTION"				value="4"/>
+		<const name="NEED_SUPPORT"						value="5"/>
+		<const name="SOS"								value="6"/>
+		<const name="GOOD_GAME"							value="7"/>
+		<const name="GOOD_LUCK"							value="8"/>
+		<const name="CARAMBA"							value="9"/>
+		<const name="AYE_AYE"							value="10"/>
+		<const name="NO_WAY"							value="11"/>
+		<const name="THANK_YOU"							value="12"/>
+		<const name="NEED_AIR_DEFENCE"					value="13"/>
+		<const name="BACK"								value="14"/>
+		<const name="NEED_VISION"						value="15"/>
+		<const name="NEED_SMOKE"						value="16"/>
+		<const name="NEED_SUPPORT_ALLY_SHIP"			value="17"/>
+		<const name="NEED_SUPPORT_ALLY_PLANE"			value="18"/>
+		<const name="NEED_SUPPORT_ENEMY_SHIP"			value="19"/>
+		<const name="GOOD_GAME_ALLY_SHIP"				value="20"/>
+		<const name="THANK_YOU_ALLY_SHIP"				value="21"/>
+		<const name="BACK_ALLY_SHIP"					value="22"/>
+		<const name="TACTIC_ALLY_SHIP"					value="23"/>
+		<const name="TACTIC_ENEMY_SHIP"					value="24"/>
+		<const name="TACTIC_ALLY_POINT"					value="25"/>
+		<const name="TACTIC_ENEMY_POINT"				value="26"/>
+		<const name="TACTIC_ALLY_BASE"					value="27"/>
+		<const name="TACTIC_ENEMY_BASE"					value="28"/>
+		<const name="TACTIC_ALLY_BUILDING"				value="29"/>
+		<const name="TACTIC_ENEMY_BUILDING"				value="30"/>
+		<const name="TACTIC_NEUTRAL_BUILDING"			value="31"/>
+		<const name="TACTIC_ALLY_PLANE"					value="32"/>
+		<const name="TACTIC_ENEMY_PLANE"				value="33"/>
+		<const name="TACTIC_NEUTRAL_SCENARIO_OBJECT"	value="34"/>
+		<const name="TACTIC_NEUTRAL_DROP_ZONE"			value="35"/>
+		<const name="TACTIC_ENEMY_KEY_OBJECT"			value="36"/>
+	</enum>
+
+	<enum name="QUICK_COMMAND_SOURCES" type="String">
+		<const name="KEYBOARD_SHORTCUT"		value="keyboard_shortcut"/>
+		<const name="B_FULLSCREEN_MENU"		value="b_fullscreen_menu"/>
+		<const name="B_SMALL_MENU"			value="b_small_menu"/>
+		<const name="MINIMAP_DIRECT"		value="minimap_direct"/>
+		<const name="TACTICAL_MAP_DIRECT"	value="tactical_map_direct"/>
+		<const name="HUD_DIRECT"			value="hud_direct"/>
+		<const name="UNKNOWN"				value="unknown"/>
+	</enum>
+
+	<enum name="QUICK_COMMAND_SENT_USING" type="String">
+		<const name="QUICK_COMMAND_MENU"		value="quick_command_menu"/>
+		<const name="QUICK_COMMAND_SMALL_MENU"	value="quick_command_small_menu"/>
+		<const name="HOTKEY"					value="hotkey"/>
+	</enum>
+
+	<enum name="EVENT_WIKI_ACTIONS" type="String">
+		<const name="SET_CAROUSEL_HIDDEN" value="setEventWikiCarouselHidden"/>
 	</enum>
 
 </constants>

@@ -88,6 +88,11 @@
 		<const name="RARITY_UNCOMMON"		value="rarity_uncommon" />
 		<const name="RARITY_EPIC"			value="rarity_epic" />
 		<const name="RARITY_LEGENDARY"		value="rarity_legendary" />
+
+		<const name="FLAGSHIP_INFO"			value="flagship_info" />
+		<const name="FLAGSHIP_FLAMMABLE"	value="flagship_flammable" />
+		<const name="FLAGSHIP_FLOODABLE"	value="flagship_floodable" />
+		<const name="FLAGSHIP_UNDERARMORED"	value="flagship_underarmored" />
 	</enum>
 
 	<enum name="BUTTON_TYPE" type="String">

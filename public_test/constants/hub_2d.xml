@@ -35,8 +35,8 @@
 		<const name="NEW_YEAR_TREE"			value="7"/>
 		<const name="SSE"					value="8"/>
 		<const name="BATTLE"				value="9"/>
-		<const name="ADECK_2"				value="10"/>
 		<const name="PEARL_HARBOR"			value="11"/>
+		<const name="LEADERBOARD"			value="12"/>
 
 		<value_to_name/>
 		<name_to_value/>
@@ -51,7 +51,7 @@
 		<const name="SSE"								value="SseBannerTooltip"/>
 		<const name="RECRUITMENT"						value="RecruitmentBannerTooltip"/>
 		<const name="ALL_NEWS"							value="IngameNewsTooltip"/>
-		<const name="ADECK_2"							value="ADeck2BannerTooltip"/>
+		<const name="LEADERBOARD"						value="LeaderboardBannerTooltip"/>
 
 		<value_to_name/>
 		<name_to_value/>

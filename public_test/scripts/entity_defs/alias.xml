@@ -76,6 +76,12 @@
 		<implementedBy>MsgPackCustomConverter.converter</implementedBy>
 	</MSGPACK_BLOB>
 
+	<JSON_BLOB>
+		USER_TYPE
+		<Type>BLOB</Type>
+		<implementedBy>JsonCustomConverter.converter</implementedBy>
+	</JSON_BLOB>
+
 	<GAMEPARAMS>
 		USER_TYPE
 		<implementedBy>GameParams.converter</implementedBy>
@@ -537,10 +543,11 @@
 	<SHOTS_PACK>
 		FIXED_DICT
 		<Properties>
-			<paramsID>	<Type>GAMEPARAMS_ID</Type>		</paramsID>
-			<ownerID>	<Type>PLAYER_ID</Type>			</ownerID>
-			<salvoID>	<Type>INT32</Type>				</salvoID>
-			<shots>		<Type>ARRAY<of>SHOT</of></Type>	</shots>
+			<paramsID>		<Type>GAMEPARAMS_ID</Type>		</paramsID>
+			<ownerID>		<Type>PLAYER_ID</Type>			</ownerID>
+			<salvoID>		<Type>INT32</Type>				</salvoID>
+			<weaponType>	<Type>INT16</Type>				</weaponType>
+			<shots>			<Type>ARRAY<of>SHOT</of></Type>	</shots>
 		</Properties>
 	</SHOTS_PACK>
 
@@ -1186,6 +1193,7 @@
 			<targetValueAchieved><Type>UINT8</Type></targetValueAchieved>
 			<closeTime><Type>UINT8</Type></closeTime>
 			<taskPool><Type>STRING</Type></taskPool>
+			<parentTaskId><Type>STRING</Type></parentTaskId>
 			<showOnHUD><Type>UINT8</Type></showOnHUD>
 			<teamId><Type>TEAM_ID</Type></teamId>
 			<name><Type>STRING</Type></name>
@@ -1880,6 +1888,22 @@
 		</Properties>
 	</PLANE_ROCKET_PACK>
 
+	<STRING_TO_FLOAT64_DICT>
+		FIXED_DICT
+		<Properties>
+			<items><Type>ARRAY
+				<of>
+					FIXED_DICT
+					<Properties>
+						<key><Type>STRING</Type></key>
+						<value><Type>FLOAT64</Type></value>
+					</Properties>
+				</of>
+			</Type></items>
+		</Properties>
+		<implementedBy>StringToFloat64Dict.converter</implementedBy>
+	</STRING_TO_FLOAT64_DICT>
+
 	<PICKLED_BLOB>
 		USER_TYPE
 		<Type>BLOB</Type>
@@ -2088,7 +2112,8 @@
 		<Properties>
 			<shotsCount><Type>INT16</Type></shotsCount>
 			<tubesLoadState><Type>ARRAY<of>INT16</of></Type></tubesLoadState>
-			<reloadingState><Type>ARRAY<of>INT8</of></Type></reloadingState>
+			<reloadingState><Type>ARRAY<of>BOOL</of></Type></reloadingState>
+			<salvoInProgressState><Type>ARRAY<of>BOOL</of></Type></salvoInProgressState>
 			<nextShootingGunId><Type>INT8</Type></nextShootingGunId>
 			<nextShootingTubeId><Type>INT8</Type></nextShootingTubeId>
 			<launchMode><Type>INT8</Type></launchMode>
